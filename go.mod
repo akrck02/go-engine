@@ -1,6 +1,6 @@
 module github.com/akrck02/go-engine
 
-go 1.25.6
+go 1.27.4
 
 require (
 	github.com/akrck02/go-renderer v0.2.1-0.20261026075344-e00505598ed6
